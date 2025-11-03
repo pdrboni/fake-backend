@@ -1,0 +1,24 @@
+{
+  "name": "fakebackend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/pdrboni/fake-backend#readme",
+  "bugs": {
+    "url": "https://github.com/pdrboni/fake-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pdrboni/fake-backend.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
